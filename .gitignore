@@ -1,0 +1,57 @@
+# Git은 아래쪽 규칙을 우선 적용한다.
+# 인증 정보 관련 규칙(env, config)은 다른 규칙에 덮이지 않도록 파일 맨 아래에 둔다.
+
+# 업무 산출물 제외 (메일 원문·요약·초안, 이미지, 보고서, 회계, 카카오톡 자료 등 개인정보·거래처 정보)
+# 업무 지침(skill 폴더)만 Git에 포함한다.
+ai_agent/workspace/**
+!ai_agent/workspace/**/
+!ai_agent/workspace/01_Daily_Briefing/skill/**
+# 폴더 구조 유지용 빈 파일(.gitkeep)은 포함
+!ai_agent/workspace/**/.gitkeep
+
+# Claude Code 개인 설정·개인 메모
+.claude/settings.local.json
+CLAUDE.local.md
+
+# 인증 정보·인증서 파일
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+token*.json
+client_secret*.json
+
+# 의존성·빌드 결과
+node_modules/
+dist/
+
+# 로그·임시 파일
+*.log
+logs/
+*.tmp
+*.bak
+
+# Office 잠금 파일 (문서를 열면 생기는 ~$ 파일)
+~$*
+
+# 운영체제·편집기
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# 인증 정보가 들어 있는 환경변수 파일 (어느 폴더에 있든 제외)
+*.env
+.env
+.env.*
+
+# 키 이름만 적은 예시 파일은 Git에 포함
+!*.env.example
+!.env.example
+
+# 설정 폴더 안의 파일 전체 제외 (env, 구글 OAuth client.json 등 인증 정보 / 2026-12-29 사용자 확정)
+# 예시 파일 포함 규칙보다 아래에 두어 email.env.example도 제외한다. 폴더 구조 유지용 .gitkeep만 포함한다.
+ai_agent/config/*
+!ai_agent/config/.gitkeep

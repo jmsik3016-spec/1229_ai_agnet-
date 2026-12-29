@@ -1,0 +1,9 @@
+# 배냇(Baenaet) AI 업무 비서 - Python 패키지 목록
+# 작성: 2026-12-29
+#
+# 현재 프로젝트에는 Python 코드가 없으며, 설치가 필요한 Python 패키지도 없다.
+# 메일(IMAP·SMTP), 구글 캘린더, 노션, 날씨(OpenWeatherMap) 연동은
+# Node.js(v26) 내장 모듈(tls, net, crypto, fetch)만 사용하며, 외부 라이브러리를 설치하지 않는다.
+#
+# Python 패키지가 필요해지면 사용자 승인 후 아래에 "패키지명==버전" 형식으로 추가한다.
+# 설치 명령: pip install -r requirements.txt
