@@ -2,12 +2,14 @@
 # 인증 정보 관련 규칙(env, config)은 다른 규칙에 덮이지 않도록 파일 맨 아래에 둔다.
 
 # 업무 산출물 제외 (메일 원문·요약·초안, 이미지, 보고서, 회계, 카카오톡 자료 등 개인정보·거래처 정보)
-# 업무 지침(skill 폴더)만 Git에 포함한다.
+# 업무 지침(skill 폴더)과 이미지 폴더(02_Image)만 Git에 포함한다.
 ai_agent/workspace/**
 !ai_agent/workspace/**/
 !ai_agent/workspace/01_Daily_Briefing/skill/**
 # 폴더 구조 유지용 빈 파일(.gitkeep)은 포함
 !ai_agent/workspace/**/.gitkeep
+# 이미지 폴더(02_Image)는 전체 포함 (2026-12-30 사용자 결정)
+!ai_agent/workspace/02_Image/**
 
 # Claude Code 개인 설정·개인 메모
 .claude/settings.local.json
